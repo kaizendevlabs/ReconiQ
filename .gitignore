@@ -1,0 +1,16 @@
+
+# Database credentials
+db_config.ini
+.env
+
+# IntelliJ files
+.idea/
+*.iml
+
+# Java generated files
+*.class
+out/
+
+# Python generated files
+__pycache__/
+*.pyc
