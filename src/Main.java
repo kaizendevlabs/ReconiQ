@@ -6,7 +6,7 @@ public class Main
     {
         SwingUtilities.invokeLater(() ->
         {
-            PurchaseOrderForm form = new PurchaseOrderForm();
+            SupplierInvoiceForm form = new SupplierInvoiceForm();
             form.setVisible(true);
         });
     }
