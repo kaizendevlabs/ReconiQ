@@ -7,7 +7,9 @@ public class Main
     {
         SwingUtilities.invokeLater(() ->
         {
-            ViewRecordsForm form = new ViewRecordsForm();
+            CompareTransactionsForm form =
+                    new CompareTransactionsForm();
+
             form.setVisible(true);
         });
     }
