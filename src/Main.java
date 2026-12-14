@@ -1,3 +1,4 @@
+
 import javax.swing.SwingUtilities;
 
 public class Main
@@ -6,7 +7,7 @@ public class Main
     {
         SwingUtilities.invokeLater(() ->
         {
-            SupplierInvoiceForm form = new SupplierInvoiceForm();
+            ViewRecordsForm form = new ViewRecordsForm();
             form.setVisible(true);
         });
     }
